@@ -27,7 +27,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**analysis-br**](https://github.com/gustavosscheffer/analysis-br) · [live](https://analysis-br.vercel.app) | Interactive map of Brazil that combines official election results by state with socioeconomic indicators, plus a statistical model estimating vote transfers between rounds | Next.js · React · TypeScript · Tailwind |
-| [**data-f1**](https://github.com/gustavosscheffer/data-f1) | Formula 1 dashboard with calendar, standings, results, driver profiles, comparisons and telemetry-based race analysis, including a replay of car positions on track. Styled after F1 TV broadcast graphics | Vue 3 |
+| [**data-f1**](https://github.com/gustavosscheffer/data-f1) · [live](https://data-f1-rouge.vercel.app) | Formula 1 dashboard with calendar, standings, results, driver profiles, comparisons and telemetry-based race analysis, including a replay of car positions on track. Styled after F1 TV broadcast graphics | Vue 3 |
 
 ## A note on my activity graph
 
