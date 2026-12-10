@@ -31,7 +31,7 @@
 
 ## A note on my activity graph
 
-Most of my professional work since 2019 lives in **private company repositories**, so it doesn't show up here. The repos on this profile are personal projects. For my production work, see my [LinkedIn](https://www.linkedin.com/in/gustavo-sebastiao-scheffer).
+Most of my professional work lives in **private company repositories**. The activity graph reflects those contributions (dates only, no code); the public repos here are personal projects. For more on my production work, see my [LinkedIn](https://www.linkedin.com/in/gustavo-sebastiao-scheffer).
 
 ## Get in touch
 
